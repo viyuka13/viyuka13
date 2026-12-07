@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-label="GitHub Activity Summary for viyuka13: 56 public repositories (9 original, 47 coursework/forks).">
+  <rect width="1000" height="220" rx="8" fill="#0E1110"/>
+  <rect x="1" y="1" width="998" height="218" rx="7" fill="none" stroke="#2A302D" stroke-width="1"/>
+  <text x="32" y="42" fill="#8C938E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.4">GITHUB SNAPSHOT · VIYUKA13</text>
+  <line x1="32" y1="56" x2="968" y2="56" stroke="#2A302D" stroke-width="1"/>
+
+  <text x="32" y="92" fill="#8C938E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">PUBLIC REPOSITORIES</text>
+  <text x="32" y="124" fill="#E6E8E3" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="bold">56</text>
+  <text x="32" y="148" fill="#8C938E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">9 original · 47 coursework/forks</text>
+
+  <text x="360" y="92" fill="#8C938E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">PRIMARY STACK</text>
+  <text x="360" y="124" fill="#B5C96A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="bold">Java · Python</text>
+  <text x="360" y="148" fill="#8C938E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Spring Boot, FastAPI, TypeScript, SQL</text>
+
+  <text x="700" y="92" fill="#8C938E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">CERTIFICATION</text>
+  <text x="700" y="124" fill="#E6E8E3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="bold">Java SE 21 (94%)</text>
+  <text x="700" y="148" fill="#8C938E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Oracle Certified Developer</text>
+
+  <line x1="32" y1="176" x2="968" y2="176" stroke="#2A302D" stroke-width="1"/>
+  <text x="32" y="198" fill="#8C938E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Updated via GitHub Actions · Static fallback committed</text>
+</svg>

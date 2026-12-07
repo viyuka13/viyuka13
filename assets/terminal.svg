@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290" role="img" aria-label="Static terminal profile: whoami Viyuka S S Software Development Engineer Chennai India; interests Distributed backend services, relational data modeling, applied ML pipelines; focus Spring Boot multi-module architecture and production-grade Java systems; philosophy Write boring, readable backend code; let data and tests prove the rest; mission Build reliable software that bridges solid backend engineering with practical intelligence.">
+  <rect width="1000" height="290" rx="8" fill="#0E1110"/>
+  <rect x="1" y="1" width="998" height="288" rx="7" fill="none" stroke="#2A302D" stroke-width="1"/>
+  <rect x="1" y="1" width="998" height="36" rx="7" fill="#161A18"/>
+  <line x1="1" y1="37" x2="999" y2="37" stroke="#2A302D" stroke-width="1"/>
+  <circle cx="24" cy="19" r="5" fill="#2A302D"/>
+  <circle cx="42" cy="19" r="5" fill="#2A302D"/>
+  <circle cx="60" cy="19" r="5" fill="#2A302D"/>
+  <text x="500" y="23" text-anchor="middle" fill="#8C938E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">viyuka13 — profile.sh</text>
+
+  <text x="32" y="76" fill="#B5C96A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">whoami</text>
+  <text x="150" y="76" fill="#E6E8E3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">Viyuka S S — Software Development Engineer (SDE) · Chennai, India</text>
+
+  <text x="32" y="116" fill="#B5C96A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">interests</text>
+  <text x="150" y="116" fill="#E6E8E3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">Distributed backend services, relational data modeling, applied ML pipelines</text>
+
+  <text x="32" y="156" fill="#B5C96A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">focus</text>
+  <text x="150" y="156" fill="#E6E8E3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">Spring Boot multi-module architecture &amp; production-grade Java systems</text>
+
+  <text x="32" y="196" fill="#B5C96A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">philosophy</text>
+  <text x="150" y="196" fill="#E6E8E3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">Write boring, readable backend code; let data and tests prove the rest.</text>
+
+  <text x="32" y="236" fill="#B5C96A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">mission</text>
+  <text x="150" y="236" fill="#E6E8E3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">Build reliable software that bridges solid backend engineering with</text>
+  <text x="150" y="258" fill="#E6E8E3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">practical intelligence.</text>
+</svg>

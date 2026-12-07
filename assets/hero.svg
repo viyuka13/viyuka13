@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="Viyuka S S — Software Development Engineer. Backend systems in Java. Intelligence in Python.">
+  <rect width="1000" height="260" rx="8" fill="#0E1110"/>
+  <rect x="1" y="1" width="998" height="258" rx="7" fill="none" stroke="#2A302D" stroke-width="1"/>
+  <line x1="64" y1="62" x2="112" y2="62" stroke="#B5C96A" stroke-width="2.5"/>
+  <text x="126" y="66" fill="#8C938E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="1.6">CHENNAI, INDIA · VIYUKA13</text>
+  <text x="64" y="128" fill="#E6E8E3" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="bold">Viyuka S S</text>
+  <text x="64" y="166" fill="#E6E8E3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">Software Development Engineer · Java &amp; Spring Boot · Applied Python ML</text>
+  <line x1="64" y1="192" x2="936" y2="192" stroke="#2A302D" stroke-width="1"/>
+  <text x="64" y="224" fill="#B5C96A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">Backend systems in Java. Intelligence in Python.</text>
+</svg>
