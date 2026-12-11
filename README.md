@@ -9,7 +9,7 @@
   <a href="https://github.com/viyuka13">GitHub</a>
 </p>
 
-## Quick Facts
+## 01 · Quick Facts
 - **Currently:** AI Engineer Intern at Astraalis AI (Remote)
 - **Previously:** AI/ML Intern at ESG Sentinel · DevOps Intern at BICS Global
 - **Education:** B.E. in Electronics & Communication Engineering, Saveetha Engineering College (2028), CGPA 8.3/10
@@ -17,10 +17,10 @@
 - **Certified:** Oracle Certified Professional – Java SE 21 Developer (94%)
 - **Interested in:** Software development, backend systems, applied AI/ML and DevOps
 
-## About Me
+## 02 · About Me
 I'm a Software Development Engineer who builds across the stack, from Spring Boot backends and React frontends to applied AI pipelines. I've worked on computer vision, anomaly detection and LLM-powered tools, and I enjoy turning messy real-world problems into working products. I'm also comfortable with Docker, GitHub Actions and Linux, so what I build is easy to ship.
 
-## Experience
+## 03 · Experience
 **AI Engineer Intern: Astraalis AI** · Sep 2026 – Present · Remote
 - Researched client workflow problems, proposed AI product solutions, and built a working demo model with a showcase video
 - Built an OpenCV-based module that blurs faces when a screenshot is taken, for a privacy-focused companion app
@@ -32,7 +32,7 @@ I'm a Software Development Engineer who builds across the stack, from Spring Boo
 **DevOps Intern: BICS Global** · Jul 2025
 - Learned Docker, virtual machines, automation and secure remote access (SSH keys, PuTTY) in a DevOps environment
 
-## Core Expertise
+## 04 · Core Expertise
 | Area | What I Do |
 |---|---|
 | Backend Development | Java 21, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring Security, REST APIs, Node.js |
@@ -42,7 +42,7 @@ I'm a Software Development Engineer who builds across the stack, from Spring Boo
 | Databases | MySQL, PostgreSQL, MongoDB, Flyway migrations |
 | DevOps & Tooling | Docker, GitHub Actions, Maven, Git/GitHub, Linux |
 
-## Impact at a Glance
+## 05 · Impact at a Glance
 | Metric | Result |
 |---|---|
 | Java SE 21 certification | Oracle Certified Professional, 94% |
@@ -51,7 +51,7 @@ I'm a Software Development Engineer who builds across the stack, from Spring Boo
 | AI Chatbot Competition | 2nd Place, Sairam Engineering College |
 | National hackathons | Top 15 – Top 50 finishes (St. Joseph, Finstein, Ramco, Kernel Prime) |
 
-## Notable Projects
+## 06 · Notable Projects
 ### Resort Management System
 - **Focus:** A complete backend for running a resort, from bookings to billing
 - **Work:** Modular Spring Boot backend with 10+ modules (billing, booking, room, F&B, HR, inventory, pricing) exposing REST APIs; role-based access control (Admin, Manager, Staff, Guest) with Spring Security; MySQL schema with JPA/Hibernate and Flyway versioned migrations; shared common module for audit logging and centralized exception handling
@@ -72,7 +72,7 @@ I'm a Software Development Engineer who builds across the stack, from Spring Boo
 - **Work:** Showcases services, workflow, machinery, clients and customer contact options
 - **Stack:** `React.js` `HTML` `CSS`
 
-## Tech Stack
+## 07 · Tech Stack
 **Languages & Frameworks**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -113,17 +113,17 @@ I'm a Software Development Engineer who builds across the stack, from Spring Boo
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## Education & Certifications
+## 08 · Education & Certifications
 - B.E. Electronics & Communication Engineering, Saveetha Engineering College, Chennai (2028), CGPA 8.3/10
 - Oracle Certified Professional – Java SE 21 Developer (94%)
 - 2nd Place, AI Chatbot Development Competition, Sairam Engineering College
 - National Hackathons: Top 50 (St. Joseph), Top 20 (Finstein), Top 20 (Ramco), Top 15 (Kernel Prime, S.A. Engineering College)
 
-## GitHub Stats
+## 09 · GitHub Stats
 ![Stats](https://github-readme-stats.shion.dev/api?username=viyuka13&theme=dark&hide_border=true&count_private=false)
 ![Top Langs](https://github-readme-stats.shion.dev/api/top-langs/?username=viyuka13&theme=dark&hide_border=true&layout=compact)
 
-## Let's Connect
+## 10 · Let's Connect
 I'm always open to conversations about software development, AI/ML, DevOps and internship or collaboration opportunities.
 
 - **LinkedIn:** [linkedin.com/in/viyuka-s-s-458289326](https://www.linkedin.com/in/viyuka-s-s-458289326/)
