@@ -1,12 +1,12 @@
-<h1 align="center">Hi, I'm Viyuka S S 👋</h1>
-<h3 align="center">SDE · Software Development Engineer</h3>
-<p align="center"><i>Java Backend · React · Applied AI/ML · DevOps</i></p>
-<p align="center">Building web apps and AI-powered products that don't break (usually) ☕</p>
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Viyuka S S — Software Development Engineer. Java and Spring Boot backend, applied Python ML. Backend systems in Java. Intelligence in Python." />
+</p>
 
 <p align="center">
+  <a href="https://viyuka.netlify.app/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/viyuka-s-s-458289326/">LinkedIn</a> ·
   <a href="mailto:viyuka1309@gmail.com">Email</a> ·
-  <a href="https://viyuka.netlify.app/">Portfolio</a>
+  <a href="https://github.com/viyuka13">GitHub</a>
 </p>
 
 ## ⚡ Quick Facts
